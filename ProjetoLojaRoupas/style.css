@@ -1,0 +1,134 @@
+.div_principal {
+    width: 80%;
+    margin: auto;
+    background-color: #6d0088;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    
+}
+.div_secundaria {
+    width: 80%;
+    font-size: large;
+}
+
+.div_secundaria a{
+    color: black; /* Herda a cor do texto pai */
+   
+    text-decoration: none; /* Remove o sublinhado */
+
+}
+
+
+.catalogo {
+    display: flex;
+    flex-wrap: wrap; /* Permite quebra de linha */
+    gap: 10px; /* Espaço entre itens */
+    justify-content: left;
+    font-size: large;
+}
+
+/* Itens do catálogo (imagens) */
+#item-catalogo {
+    flex: 1 1 200px; /* Largura mínima de 200px, cresce igualmente */
+    max-width: 300px; /* Largura máxima opcional */
+    text-align: center;
+    font-weight: bold;
+   
+}
+#item-catalogo:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra ao passar o mouse */
+    transition: box-shadow 0.3s; /* Animação suave */
+}
+
+#item-catalogo img {
+    width: 60%;
+    height: auto; /* Mantém proporção */
+    border-radius: 5px; /* Bordas arredondadas opcionais */
+    
+    
+}
+
+#item-catalogo img:hover {
+    transform: scale(1.05); /* Aumenta ligeiramente ao passar o mouse */
+    transition: transform 0.3s; /* Animação suave */
+}
+
+.catalogo a{
+    color: black; /* Herda a cor do texto pai */
+    text-decoration: none; /* Remove o sublinhado */
+    
+}
+
+a:visited {
+    color: inherit; /* Mantém a cor mesmo após visita */
+}
+
+/* ===== Estilos da loja ===== */
+.container { width: 90%; margin: 20px auto; }
+.site-header { background: #6d0088; color: white; padding: 12px 0; }
+.site-header .container { display:flex; align-items:center; justify-content:space-between; }
+.brand { margin:0; font-size:1.4rem; }
+.nav a{ color: white; margin-left:12px; text-decoration:none; }
+.hero{ padding:18px 0; }
+.produto-card{ border:1px solid #eee; padding:12px; border-radius:8px; width:220px; text-align:center; }
+.produto-card img{ width:100%; height:auto; }
+.catalogo{ display:flex; gap:16px; flex-wrap:wrap; }
+.preco{ color: #b12704; font-weight:700; }
+
+.product-page{ display:flex; gap:20px; align-items:flex-start; padding:20px 0; }
+.product-media img{ width:360px; max-width:100%; border-radius:8px; }
+.product-info{ max-width:520px; }
+
+.cart-list{ list-style:none; padding:0; }
+.cart-list li{ display:flex; gap:12px; align-items:center; padding:10px 0; border-bottom:1px solid #eee; }
+.cart-list img{ width:80px; height:auto; }
+.cart-item-info{ flex:1; }
+.cart-item-actions button{ background:#c62828; color:white; border:none; padding:8px 10px; border-radius:4px; cursor:pointer; }
+.cart-total{ margin-top:12px; font-size:1.1rem; }
+
+button{ background:#6d0088; color:white; border:none; padding:8px 10px; border-radius:6px; cursor:pointer; }
+
+@media (max-width:720px){
+    .product-page{ flex-direction:column; }
+    .produto-card{ width:100%; }
+}
+
+/* ===== Melhoria estética adicional ===== */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+:root{
+    --accent:#6d0088;
+    --accent-2:#7e1ea6;
+    --muted:#f4f4f6;
+    --card:#ffffff;
+    --text:#222;
+}
+*{box-sizing:border-box}
+body{
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background: linear-gradient(180deg, #faf8fb 0%, #fff 60%);
+    color:var(--text);
+    margin:0;
+    -webkit-font-smoothing:antialiased;
+}
+.site-header{ box-shadow: 0 3px 10px rgba(0,0,0,0.06); }
+.hero{ background: linear-gradient(90deg,var(--accent) 0%, var(--accent-2) 100%); color:white; padding:28px; border-radius:12px; box-shadow:0 6px 18px rgba(109,0,136,0.12); }
+.hero h2{ margin:0 0 6px 0; font-weight:600; }
+.hero p{ margin:0; opacity:0.95 }
+.catalogo{ gap:20px; display:flex; flex-wrap:wrap; justify-content:flex-start; }
+.produto-card{ background:var(--card); box-shadow:0 6px 14px rgba(16,24,40,0.06); transition:transform .18s ease, box-shadow .18s ease; }
+.produto-card:hover{ transform:translateY(-6px); box-shadow:0 18px 36px rgba(16,24,40,0.12); }
+.produto-card h3{ margin:10px 0 6px 0; font-size:1.05rem; }
+.produto-card .preco{ margin:6px 0 12px 0; font-size:1.05rem; }
+button{ transition:background .12s ease, transform .08s ease; }
+button:hover{ transform:translateY(-2px); opacity:0.97 }
+select, input[type="number"]{ padding:8px 10px; border-radius:6px; border:1px solid #e6e6e9; margin:6px 0 12px 0; }
+.product-info label{ display:block; margin-top:8px; font-weight:600; }
+.container footer{ margin-top:36px; padding:18px 0; text-align:center; color:#666; font-size:0.95rem; }
+.cart-list li img{ border-radius:6px; }
+
+@media (max-width:520px){
+    .site-header .container{ flex-direction:column; gap:10px; align-items:flex-start }
+    .nav a{ margin-left:8px; }
+}
+

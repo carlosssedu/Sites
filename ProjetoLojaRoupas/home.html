@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wish Magic - Loja</title>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="brand">Wish Magic</h1>
+            <nav class="nav">
+                <a href="home.html">Início</a>
+                <a href="#catalogo">Produtos</a>
+                <a href="cart.html" class="cart-link">Carrinho (<span id="cart-count">0</span>)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h2>Navegue pelo nosso catálogo</h2>
+            <p>Roupas estilosas e confortáveis — escolha seu look.</p>
+        </section>
+
+        <section id="catalogo" class="catalogo">
+            <article class="produto-card">
+                <a href="produtos/camisa_hiphop.html"><img src="fotos/Produto.png" alt="Camiseta Hip-Hop"></a>
+                <h3><a href="produtos/camisa_hiphop.html">Camiseta Hip-Hop</a></h3>
+                <p class="preco">R$ 79,90</p>
+                <button onclick="location.href='produtos/camisa_hiphop.html'">Ver produto</button>
+            </article>
+
+            <article class="produto-card">
+                <a href="produtos/camisa_hiphop.html"><img src="fotos/Produto.svg" alt="Camiseta Básica"></a>
+                <h3><a href="produtos/camisa_hiphop.html">Camiseta Básica</a></h3>
+                <p class="preco">R$ 59,90</p>
+                <button onclick="location.href='produtos/camisa_hiphop.html'">Ver produto</button>
+            </article>
+        </section>
+    </main>
+
+    <footer class="container">
+        <small>© 2026 Wish Magic — Loja de roupas. Fotos e imagens exemplo.</small>
+    </footer>
+
+    <script src="cart.js"></script>
+</body>
+</html>
+

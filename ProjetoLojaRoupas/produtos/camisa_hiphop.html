@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Camiseta Hip-Hop — Wish Magic</title>
+    <link rel="stylesheet" href="../style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="../cart.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="brand">Wish Magic</h1>
+            <nav class="nav">
+                <a href="../home.html">Início</a>
+                <a href="../home.html#catalogo">Produtos</a>
+                <a href="../cart.html">Carrinho (<span id="cart-count">0</span>)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container product-page">
+        <div class="product-media">
+            <img src="../fotos/Produto.png" alt="Camiseta Hip-Hop">
+        </div>
+        <div class="product-info">
+            <h2>Camiseta Hip-Hop</h2>
+            <p class="preco">R$ 79,90</p>
+            <p>Camisa com corte moderno, tecido respirável e estampa minimalista. Disponível nos tamanhos P, M, G e GG.</p>
+            <div class="product-controls">
+                <label for="tamanho">Tamanho:</label>
+                <select id="tamanho">
+                    <option value="P">P</option>
+                    <option value="M" selected>M</option>
+                    <option value="G">G</option>
+                    <option value="GG">GG</option>
+                </select>
+
+                <label for="quantidade">Quantidade:</label>
+                <input type="number" id="quantidade" value="1" min="1">
+
+                <button id="add-to-cart">Adicionar ao carrinho</button>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const product = { id: 'camisa_hiphop', name: 'Camiseta Hip-Hop', price: 79.90, image: '../fotos/Produto.svg' };
+        document.getElementById('add-to-cart').addEventListener('click', () => {
+            const tamanho = document.getElementById('tamanho').value;
+            const quantidade = Number(document.getElementById('quantidade').value) || 1;
+            const item = {...product, tamanho, quantidade };
+            addToCart(item);
+            alert('Produto adicionado ao carrinho');
+            location.href = '../cart.html';
+        });
+    </script>
+</body>
+</html>
